@@ -1,0 +1,154 @@
+{
+  "ComplexPadesul": {
+    "venueSlug": "ComplexPadesul",
+    "venueName": "Complex Padesul",
+    "updatedAt": "2026-03-01",
+    "phone": "+40 7xx xxx xxx",
+    "address": "Timișoara",
+    "bookingUrl": "https://hotel-rivo.pynbooking.direct/",
+    "categories": [
+      {
+        "id": "aperitiv",
+        "name": {
+          "ro": "Aperitiv",
+          "en": "Starters"
+        },
+        "icon": "🥗"
+      },
+      {
+        "id": "micdejun",
+        "name": {
+          "ro": "Mic dejun",
+          "en": "Breakfast"
+        },
+        "icon": "🍳"
+      },
+      {
+        "id": "ciorbe",
+        "name": {
+          "ro": "Ciorbe",
+          "en": "Soups"
+        },
+        "icon": "🥣"
+      },
+      {
+        "id": "porc",
+        "name": {
+          "ro": "Preparate din porc",
+          "en": "Pork"
+        },
+        "icon": "🍖"
+      },
+      {
+        "id": "pui",
+        "name": {
+          "ro": "Preparate din pui",
+          "en": "Chicken"
+        },
+        "icon": "🍗"
+      },
+      {
+        "id": "pizza",
+        "name": {
+          "ro": "Pizza (32 cm)",
+          "en": "Pizza (32 cm)"
+        },
+        "icon": "🍕"
+      },
+      {
+        "id": "bauturi",
+        "name": {
+          "ro": "Băuturi",
+          "en": "Drinks"
+        },
+        "icon": "🥤"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "categoryId": "aperitiv",
+        "name": {
+          "ro": "Bruschete cu roșii",
+          "en": "Tomato bruschetta"
+        },
+        "weight": "150g",
+        "priceLei": 16,
+        "image": "/images/p-1.svg",
+        "description": {
+          "ro": "Pâine prăjită, roșii, ulei de măsline, busuioc.",
+          "en": "Toasted bread, tomatoes, olive oil, basil."
+        }
+      },
+      {
+        "id": "i2",
+        "categoryId": "micdejun",
+        "name": {
+          "ro": "Mic dejun englezesc",
+          "en": "English breakfast"
+        },
+        "weight": "250g",
+        "priceLei": 25,
+        "image": "/images/p-2.svg"
+      },
+      {
+        "id": "i3",
+        "categoryId": "ciorbe",
+        "name": {
+          "ro": "Ciorbă de burtă",
+          "en": "Tripe soup"
+        },
+        "weight": "400g",
+        "priceLei": 21,
+        "image": "/images/p-3.svg"
+      },
+      {
+        "id": "i4",
+        "categoryId": "porc",
+        "name": {
+          "ro": "Ceafă Padesul",
+          "en": "Padesul pork neck"
+        },
+        "weight": "300g",
+        "priceLei": 39,
+        "image": "/images/p-4.svg"
+      },
+      {
+        "id": "i5",
+        "categoryId": "pui",
+        "name": {
+          "ro": "Pui dulce-picant cu legume și orez basmati",
+          "en": "Sweet & spicy chicken with veggies and basmati"
+        },
+        "weight": "300g",
+        "priceLei": 38,
+        "image": "/images/p-5.svg",
+        "tags": [
+          "picant"
+        ]
+      },
+      {
+        "id": "i6",
+        "categoryId": "pizza",
+        "name": {
+          "ro": "Pizza Padesul",
+          "en": "Pizza Padesul"
+        },
+        "weight": "550g",
+        "priceLei": 33,
+        "image": "/images/p-6.svg"
+      },
+      {
+        "id": "i7",
+        "categoryId": "bauturi",
+        "name": {
+          "ro": "Aperol Spritz",
+          "en": "Aperol Spritz"
+        },
+        "weight": "350g",
+        "priceLei": 23,
+        "image": "/images/p-7.svg"
+      }
+    ]
+  }
+}
